@@ -135,11 +135,6 @@ Entre os principais destaques estão a organização por módulos, execução se
 ## 6 · Contato
 
 <p>
-  &nbsp;&nbsp;
-  <a href="https://github.com/gibadalcin" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-gibadalcin-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub - gibadalcin">
-  </a>
-  &nbsp;&nbsp;
   <a href="https://www.olinx.com.br" target="_blank">
     <img src="https://img.shields.io/badge/Portf%C3%B3lio-Olinx%20Site-D6AE3D?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" alt="Portfólio - Olinx Site">
   </a>
