@@ -4,7 +4,7 @@
 
 Profissional de TI com atuação desde 2018, graduado em Sistemas de Informação pela UNISINOS e Técnico em Informática pela UNIFTEC. Experiência em desenvolvimento e sustentação de sistemas corporativos, infraestrutura, suporte técnico, automação e proteção de dados.
 
-Atualmente atuo como profissional autônomo e desenvolvo soluções autorais sob a marca Olinx, com foco em qualidade, segurança, confiabilidade e resolução de problemas.
+Atualmente atuo como profissional autônomo e desenvolvo soluções autorais de minha autoria, com foco em qualidade, segurança, confiabilidade e resolução de problemas.
 
 ---
 
@@ -40,7 +40,7 @@ Atualmente atuo como profissional autônomo e desenvolvo soluções autorais sob
 
 ### Profissional autônomo de TI
 
-Prestação de serviços de informática iniciada em 2018, com atuação autônoma atual e desenvolvimento de projetos sob a marca Olinx.
+Prestação de serviços de informática iniciada em 2018, com atuação autônoma atual e desenvolvimento de projetos autoriais.
 
 - Diagnóstico, manutenção e modernização de equipamentos.
 - Configuração de sistemas operacionais, infraestrutura e ambientes virtualizados.
@@ -60,9 +60,9 @@ Atuação em projetos corporativos para Delly’s Food Service e Livelo, com des
 
 ## 04 · Projetos principais
 
-### Olinx Site
+### Portfólio Profissional
 
-Presença institucional da Olinx, destinada à apresentação da marca, serviços, projetos e canais de contato em português e inglês.
+Portfólio profissional de Gilberto Dalcin, destinado à apresentação de serviços, projetos autorais e canais de contato em português e inglês.
 
 **Stack:** `Next.js 16` · `React 19` · `TypeScript` · `CSS Modules` · `next-intl` · `Zod` · `Vitest` · `Testing Library` · `Vercel`
 
@@ -71,17 +71,17 @@ Presença institucional da Olinx, destinada à apresentação da marca, serviço
 - SEO técnico, metadata localizada, sitemap, canonical e hreflang.
 - Vercel Analytics e Speed Insights, testes automatizados e validação de tipos.
 
-**Status:** site publicado. [Acessar Olinx](https://www.olinx.com.br).
+**Status:** identidade e endereço público em transição.
 
 <p>
   <a href="https://github.com/gibadalcin/olinx-site-public" target="_blank">
-    <img src="https://img.shields.io/badge/Ver%20apresenta%C3%A7%C3%A3o%20p%C3%BAblica-OLINX%20SITE-D6AE3D?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Ver apresentação pública do Olinx Site">
+    <img src="https://img.shields.io/badge/Ver%20apresenta%C3%A7%C3%A3o%20p%C3%BAblica-PORTF%C3%93LIO-D6AE3D?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Ver apresentação pública do Portfólio Profissional">
   </a>
 </p>
 
 ---
 
-### OLINX NEXA PC
+### GD Nexa PC
 
 Aplicação desktop em desenvolvimento para manutenção, diagnóstico, auditoria e automação operacional do Windows, baseada em um Runtime Modular Declarativo.
 
@@ -97,13 +97,13 @@ Aplicação desktop em desenvolvimento para manutenção, diagnóstico, auditori
 
 <p>
   <a href="https://github.com/gibadalcin/olinx-nexa-pc-public" target="_blank">
-    <img src="https://img.shields.io/badge/Ver%20apresenta%C3%A7%C3%A3o%20p%C3%BAblica-OLINX%20NEXA%20PC-D6AE3D?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Ver apresentação pública do OLINX NEXA PC">
+    <img src="https://img.shields.io/badge/Ver%20apresenta%C3%A7%C3%A3o%20p%C3%BAblica-GD%20NEXA%20PC-D6AE3D?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Ver apresentação pública do GD Nexa PC">
   </a>
 </p>
 
 ---
 
-### Olinx Security
+### GD Secure
 
 Plataforma em desenvolvimento para monitoramento autorizado de exposição digital, correlação de inteligência de ameaças, classificação de riscos e gestão de remediação.
 
@@ -130,11 +130,7 @@ Atualmente aprofundando conhecimentos em segurança da informação, arquitetura
 
 ## 06 · Contato
 
-<p>
-  <a href="https://www.olinx.com.br" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-Olinx%20Site-D6AE3D?style=for-the-badge&logo=vercel&logoColor=white&labelColor=000000" alt="Portfólio - Olinx Site">
-  </a>
-</p>
+[Perfil GitHub](https://github.com/gibadalcin)
 
 ---
 
