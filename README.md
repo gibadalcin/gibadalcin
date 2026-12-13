@@ -60,23 +60,18 @@ Atuação em projetos corporativos para Delly’s Food Service e Livelo, com des
 
 ## 04 · Projetos principais
 
-### Olinx Security
-
-Plataforma autoral de segurança da informação em desenvolvimento, com foco em gestão de ativos, controle de acesso, autorização operacional, integridade de dados, rastreabilidade e auditoria.
-
-`Python` · `PostgreSQL` · `SQLite` · `Docker` · `Testes automatizados` · `Segurança de aplicações`
-
-**Status:** projeto em desenvolvimento.
-
----
-
 ### Olinx Site
 
-Projeto web autoral destinado à apresentação da Olinx, de suas soluções tecnológicas e do portfólio profissional.
+Presença institucional da Olinx, destinada à apresentação da marca, serviços, projetos e canais de contato em português e inglês.
 
-`Next.js` · `TypeScript` · `PostgreSQL` · `Supabase` · `CSS Modules`
+**Stack:** `Next.js 16` · `React 19` · `TypeScript` · `CSS Modules` · `next-intl` · `Zod` · `Vitest` · `Testing Library` · `Vercel`
 
-Arquitetura modular, internacionalização, acessibilidade, SEO, integração de serviços, segurança de aplicações e testes automatizados.
+- Arquitetura modular por features, com conteúdo separado da interface.
+- Experiência editorial responsiva, internacionalização e acessibilidade.
+- SEO técnico, metadata localizada, sitemap, canonical e hreflang.
+- Vercel Analytics e Speed Insights, testes automatizados e validação de tipos.
+
+**Status:** site publicado. [Acessar Olinx](https://www.olinx.com.br).
 
 <p>
   <a href="https://github.com/gibadalcin/olinx-site-public" target="_blank">
@@ -88,21 +83,38 @@ Arquitetura modular, internacionalização, acessibilidade, SEO, integração de
 
 ### OLINX NEXA PC
 
-Aplicação desktop autoral em desenvolvimento, criada em **Python** para manutenção, diagnóstico e automação em ambiente Windows.
+Aplicação desktop em desenvolvimento para manutenção, diagnóstico, auditoria e automação operacional do Windows, baseada em um Runtime Modular Declarativo.
 
-O projeto explora arquitetura modular, interface desktop moderna, execução controlada de processos do sistema, automação de tarefas, separação de responsabilidades, segurança operacional e evolução contínua de uma aplicação local voltada a suporte técnico.
+**Stack:** `Python` · `PySide6` · `Windows` · `pytest`
 
-`Python` · `PySide6` · `Arquitetura modular` · `Processos do sistema` · `Automação` · `Diagnóstico Windows` · `Interface desktop` · `Testes` · `Documentação técnica`
+- Detecção de capacidades e ativação contextual de módulos.
+- Separação entre interface, runtime, serviços e execução do sistema.
+- Validação prévia, controle de privilégios e execução orientada a segurança.
+- Feedback operacional normalizado e exportação de evidências em TXT e JSON.
+- Testes automatizados, validação arquitetural e decisões documentadas em ADRs.
 
-Entre os principais destaques estão a organização por módulos, execução segura de comandos, controle de processos, interface contextual, diagnóstico do ambiente Windows, automação de rotinas de manutenção e documentação técnica orientada à evolução do projeto.
-
-**Status:** repositório principal privado; apresentação pública disponível.
+**Status:** em desenvolvimento ativo.
 
 <p>
   <a href="https://github.com/gibadalcin/olinx-nexa-pc-public" target="_blank">
     <img src="https://img.shields.io/badge/Ver%20apresenta%C3%A7%C3%A3o%20p%C3%BAblica-OLINX%20NEXA%20PC-D6AE3D?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Ver apresentação pública do OLINX NEXA PC">
   </a>
 </p>
+
+---
+
+### Olinx Security
+
+Plataforma em desenvolvimento para monitoramento autorizado de exposição digital, correlação de inteligência de ameaças, classificação de riscos e gestão de remediação.
+
+**Stack:** `Python` · `FastAPI` · `SQLAlchemy` · `PostgreSQL` · `SQLite` · `Alembic` · `Docker` · `pytest`
+
+- Arquitetura multiempresa com isolamento de dados, gestão de ativos, autorizações e auditoria.
+- Integração com o catálogo público CISA KEV e gestão de riscos e remediação.
+- Jornadas laboratoriais de evidências, criptografia, observabilidade e recuperação.
+- Validação automatizada em SQLite e PostgreSQL.
+
+**Status:** desenvolvimento e validação em laboratório, com dados sintéticos nas jornadas de evidências; sem liberação para operação em produção ou tratamento de dados reais.
 
 ---
 
