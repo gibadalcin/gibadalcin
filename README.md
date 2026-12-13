@@ -81,7 +81,7 @@ Portfólio profissional de Gilberto Dalcin, destinado à apresentação de servi
 
 ---
 
-### GD Nexa PC
+### GD Diagnostic Platform
 
 Aplicação desktop em desenvolvimento para manutenção, diagnóstico, auditoria e automação operacional do Windows, baseada em um Runtime Modular Declarativo.
 
@@ -96,14 +96,14 @@ Aplicação desktop em desenvolvimento para manutenção, diagnóstico, auditori
 **Status:** em desenvolvimento ativo.
 
 <p>
-  <a href="https://github.com/gibadalcin/olinx-nexa-pc-public" target="_blank">
-    <img src="https://img.shields.io/badge/Ver%20apresenta%C3%A7%C3%A3o%20p%C3%BAblica-GD%20NEXA%20PC-D6AE3D?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Ver apresentação pública do GD Nexa PC">
+  <a href="https://github.com/gibadalcin/gd-diagnostic-platform-public" target="_blank">
+    <img src="https://img.shields.io/badge/Ver%20apresenta%C3%A7%C3%A3o%20p%C3%BAblica-GD%20DIAGNOSTIC%20PLATFORM-D6AE3D?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Ver apresentação pública do GD Diagnostic Platform">
   </a>
 </p>
 
 ---
 
-### GD Secure
+### GD Security Platform
 
 Plataforma em desenvolvimento para monitoramento autorizado de exposição digital, correlação de inteligência de ameaças, classificação de riscos e gestão de remediação.
 
