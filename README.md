@@ -1,8 +1,10 @@
-Desenvolvedor Front-end | React | Next.js | TypeScript
+# Gilberto Dalcin
 
-Profissional de tecnologia com experiência no desenvolvimento, sustentação e evolução de aplicações web em ambiente corporativo, com foco em front-end moderno, integração de APIs, qualidade de código, performance, acessibilidade e arquitetura modular.
+**Tecnologia da Informação | Desenvolvimento de Software | Infraestrutura | Segurança da Informação**
 
-Atualmente desenvolvo projetos autorais voltados a presença digital, arquitetura de software, automação, qualidade, segurança e uso responsável de IA no desenvolvimento.
+Profissional de TI com atuação desde 2018, graduado em Sistemas de Informação pela UNISINOS e Técnico em Informática pela UNIFTEC. Experiência em desenvolvimento e sustentação de sistemas corporativos, infraestrutura, suporte técnico, automação e proteção de dados.
+
+Atualmente atuo como profissional autônomo e desenvolvo soluções autorais sob a marca Olinx, com foco em qualidade, segurança, confiabilidade e resolução de problemas.
 
 ---
 
@@ -20,64 +22,57 @@ Atualmente desenvolvo projetos autorais voltados a presença digital, arquitetur
 
 ---
 
-## 02 · Stack e ferramentas
+## 02 · Competências e ferramentas
 
-### Front-end
-
-`JavaScript ES6+` · `TypeScript` · `React` · `Next.js` · `Vue.js` · `HTML5` · `CSS3` · `SCSS` · `CSS Modules`
-
-Atuação com componentização, responsividade, acessibilidade, SEO técnico e construção de interfaces web modernas.
-
----
-
-### Back-end, dados e integrações
-
-`Node.js` · `APIs REST` · `PostgreSQL` · `Supabase` · `Drizzle ORM` · `Firebase` · `MongoDB` · `SQL / NoSQL`
-
-Experiência com consumo de APIs, autenticação, modelagem de dados, persistência e integração com serviços externos.
+- **Desenvolvimento:** JavaScript, TypeScript, Python, React, Next.js, Vue.js, Node.js, HTML5, CSS3, SCSS, CSS Modules, jQuery e Knockout.js.
+- **Infraestrutura e suporte:** hardware, diagnóstico, manutenção, Windows, Linux, redes, virtualização, WSL e Docker.
+- **Segurança da informação:** autenticação, autorização, controle de acesso, criptografia, segurança de aplicações, OSINT, fundamentos de análise de vulnerabilidades e LGPD.
+- **Integrações e dados:** APIs REST, OAuth, PostgreSQL, SQLite, Supabase, Drizzle ORM, Firebase, MongoDB, SQL e NoSQL.
+- **Cloud e operações:** DigitalOcean, Oracle Cloud, Google Cloud Storage, Git, GitHub, CI/CD e deploy.
+- **Proteção de dados:** extração, recuperação, backup, migração, custódia criptografada e validação de integridade.
+- **Análise e qualidade:** análise de requisitos, arquitetura modular, ADRs, Vitest, Testing Library, testes automatizados, documentação técnica, revisão de código, performance e automação.
+- **Metodologias e UX:** Scrum, Kanban, Jira, Figma, prototipação, acessibilidade, usabilidade e colaboração multidisciplinar.
+- **IA aplicada:** GitHub Copilot, GPT e Gemini como apoio à análise, desenvolvimento, investigação, revisão e automação, com validação e responsabilidade humana.
 
 ---
 
-### Qualidade, arquitetura e processo
+## 03 · Experiência profissional
 
-`Git` · `GitHub` · `Vitest` · `Testing Library` · `ADRs` · `CI/CD` · `Scrum` · `Kanban` · `Jira`
+### Profissional autônomo de TI
 
-Foco em arquitetura modular, documentação técnica, testes automatizados, rastreabilidade e evolução incremental.
+Prestação de serviços de informática iniciada em 2018, com atuação autônoma atual e desenvolvimento de projetos sob a marca Olinx.
 
----
+- Diagnóstico, manutenção e modernização de equipamentos.
+- Configuração de sistemas operacionais, infraestrutura e ambientes virtualizados.
+- Extração, migração e proteção de dados.
+- Desenvolvimento de software, automação e soluções tecnológicas.
 
-### IA aplicada ao desenvolvimento
+### Compass UOL | Desenvolvedor de Software (2021 – agosto de 2025)
 
-`GitHub Copilot` · `GPT` · `Gemini`
+Atuação em projetos corporativos para Delly’s Food Service e Livelo, com desenvolvimento, sustentação e evolução de aplicações web em produção.
 
-Uso de IA como apoio em arquitetura, revisão, documentação, testes, produtividade e análise técnica, mantendo decisão, validação e direção técnica sob responsabilidade humana.
-
----
-
-## 3 · Experiência
-
-### Compass UOL | Desenvolvedor de Software
-
-Atuação no desenvolvimento, sustentação e evolução de aplicações web em ambiente corporativo.
-
-Principais responsabilidades:
-
-- Desenvolvimento e manutenção de aplicações web.
-- Construção e evolução de interfaces.
-- Integração com APIs REST.
-- Correção de bugs e melhoria contínua.
-- Otimização de performance.
-- Atuação em squads ágeis.
-- Apoio na análise técnica e evolução de soluções.
-- Colaboração com times de negócio, produto, desenvolvimento e infraestrutura.
+- Construção de interfaces, integração com APIs e tratamento de dados.
+- Correção de falhas, otimização de desempenho e revisão de código.
+- Análise técnica e melhoria contínua de soluções.
+- Colaboração com equipes multidisciplinares em ambientes ágeis.
 
 ---
 
-## 4 · Projetos principais
+## 04 · Projetos principais
+
+### Olinx Security
+
+Plataforma autoral de segurança da informação em desenvolvimento, com foco em gestão de ativos, controle de acesso, autorização operacional, integridade de dados, rastreabilidade e auditoria.
+
+`Python` · `PostgreSQL` · `SQLite` · `Docker` · `Testes automatizados` · `Segurança de aplicações`
+
+**Status:** projeto em desenvolvimento.
+
+---
 
 ### Olinx Site
 
-Site institucional da **Olinx Digital**, desenvolvido como projeto autoral e vitrine técnica.
+Portfólio e site de apresentação da marca **Olinx Digital**, desenvolvido como projeto autoral e vitrine técnica.
 
 O projeto reúne front-end moderno, arquitetura modular, internacionalização, SEO, acessibilidade, banco de dados, autenticação administrativa, área de recrutadores com acesso controlado, auditoria, notificações por e-mail, download protegido de currículo e rate limit em rotas sensíveis.
 
@@ -126,13 +121,17 @@ Entre os principais destaques estão a organização por módulos, execução se
 
 ---
 
-## 5 · Atualmente estudando
+## 05 · Formação e desenvolvimento contínuo
 
-`Engenharia de Software` · `Arquitetura de aplicações` · `Performance web` · `Escalabilidade` · `Qualidade de software` · `Segurança aplicada` · `IA aplicada ao desenvolvimento` · `Modelagem de dados` · `Documentação técnica`
+- **Bacharelado em Sistemas de Informação** — UNISINOS, 2025.
+- **Técnico em Informática** — UNIFTEC, 2021.
+- Estudos complementares em segurança da informação, redes, Linux, cibersegurança, LGPD e desenvolvimento de software.
+
+Atualmente aprofundando conhecimentos em segurança da informação, arquitetura de software, infraestrutura, automação e qualidade de sistemas.
 
 ---
 
-## 6 · Contato
+## 06 · Contato
 
 <p>
   <a href="https://www.olinx.com.br" target="_blank">
