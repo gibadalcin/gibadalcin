@@ -72,27 +72,12 @@ Plataforma autoral de segurança da informação em desenvolvimento, com foco em
 
 ### Olinx Site
 
-Portfólio e site de apresentação da marca **Olinx Digital**, desenvolvido como projeto autoral e vitrine técnica.
+Projeto web autoral destinado à apresentação da Olinx, de suas soluções tecnológicas e do portfólio profissional.
 
-O projeto reúne front-end moderno, arquitetura modular, internacionalização, SEO, acessibilidade, banco de dados, autenticação administrativa, área de recrutadores com acesso controlado, auditoria, notificações por e-mail, download protegido de currículo e rate limit em rotas sensíveis.
+`Next.js` · `TypeScript` · `PostgreSQL` · `Supabase` · `CSS Modules`
 
-**Tecnologias e recursos**
+Arquitetura modular, internacionalização, acessibilidade, SEO, integração de serviços, segurança de aplicações e testes automatizados.
 
-`Next.js` · `TypeScript` · `CSS Modules` · `next-intl` · `PostgreSQL` · `Supabase` · `Drizzle ORM` · `Auth.js` · `Resend` · `Vitest` · `Testing Library`
-
-**Destaques técnicos**
-
-- Arquitetura modular por domínio.
-- Rotas localizadas em português e inglês.
-- SEO técnico, sitemap, robots e metadados por página.
-- Área de recrutadores com acesso por código temporário.
-- Fluxo progressivo com alinhamento da oportunidade, perfil resumido, perfil detalhado e download protegido.
-- Auditoria de eventos, notificações por e-mail e rate limit em rotas sensíveis.
-- Testes automatizados, typecheck e build de produção validados.
-
-**Status**
-
-Repositório principal privado.  
 <p>
   <a href="https://github.com/gibadalcin/olinx-site-public" target="_blank">
     <img src="https://img.shields.io/badge/Ver%20apresenta%C3%A7%C3%A3o%20p%C3%BAblica-OLINX%20SITE-D6AE3D?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" alt="Ver apresentação pública do Olinx Site">
