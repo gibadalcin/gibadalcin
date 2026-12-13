@@ -135,9 +135,6 @@ Entre os principais destaques estão a organização por módulos, execução se
 ## 6 · Contato
 
 <p>
-  <a href="https://linkedin.com/in/gilbertodalcin" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Gilberto%20Dalcin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn - Gilberto Dalcin">
-  </a>
   &nbsp;&nbsp;
   <a href="https://github.com/gibadalcin" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-gibadalcin-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub - gibadalcin">
