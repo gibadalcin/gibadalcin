@@ -4,8 +4,6 @@
 
 Profissional de TI com atuação desde 2018, graduado em Sistemas de Informação pela UNISINOS e Técnico em Informática pela UNIFTEC. Experiência em desenvolvimento e sustentação de sistemas corporativos, infraestrutura, suporte técnico, automação e proteção de dados.
 
-Atualmente atuo como profissional autônomo e desenvolvo soluções autorais de minha autoria, com foco em qualidade, segurança, confiabilidade e resolução de problemas.
-
 ---
 
 ## 01 · Principais tecnologias
@@ -37,15 +35,6 @@ Atualmente atuo como profissional autônomo e desenvolvo soluções autorais de 
 ---
 
 ## 03 · Experiência profissional
-
-### Profissional autônomo de TI
-
-Prestação de serviços de informática iniciada em 2018, com atuação autônoma atual e desenvolvimento de projetos autoriais.
-
-- Diagnóstico, manutenção e modernização de equipamentos.
-- Configuração de sistemas operacionais, infraestrutura e ambientes virtualizados.
-- Extração, migração e proteção de dados.
-- Desenvolvimento de software, automação e soluções tecnológicas.
 
 ### Compass UOL | Desenvolvedor de Software (2021 – agosto de 2025)
 
