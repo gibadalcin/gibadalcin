@@ -34,20 +34,7 @@ Profissional de TI com atuação desde 2018, graduado em Sistemas de Informaçã
 
 ---
 
-## 03 · Experiência profissional
-
-### Compass UOL | Desenvolvedor de Software (2021 – agosto de 2025)
-
-Atuação em projetos corporativos para Delly’s Food Service e Livelo, com desenvolvimento, sustentação e evolução de aplicações web em produção.
-
-- Construção de interfaces, integração com APIs e tratamento de dados.
-- Correção de falhas, otimização de desempenho e revisão de código.
-- Análise técnica e melhoria contínua de soluções.
-- Colaboração com equipes multidisciplinares em ambientes ágeis.
-
----
-
-## 04 · Projetos principais
+## 03 · Projetos principais
 
 ### Portfólio Profissional
 
@@ -107,7 +94,7 @@ Plataforma em desenvolvimento para monitoramento autorizado de exposição digit
 
 ---
 
-## 05 · Formação e desenvolvimento contínuo
+## 04 · Formação e desenvolvimento contínuo
 
 - **Bacharelado em Sistemas de Informação** — UNISINOS, 2025.
 - **Técnico em Informática** — UNIFTEC, 2021.
@@ -117,7 +104,7 @@ Atualmente aprofundando conhecimentos em segurança da informação, arquitetura
 
 ---
 
-## 06 · Contato
+## 05 · Contato
 
 [Perfil GitHub](https://github.com/gibadalcin)
 
